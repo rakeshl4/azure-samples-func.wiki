@@ -1,14 +1,10 @@
-This section provides an overview of the prerequisites that you will need if working with CARML on your local machine and, for example, run the [utilities/tools/Test-ModuleLocally.ps1](https://github.com/Azure/ResourceModules/blob/main/utilities/tools/Test-ModuleLocally.ps1) script.
-
----
-
 ### _Navigation_
 
 - [Prerequisites](#prerequisites)
 
 ---
 
-# Prerequisites
+# 1 Prerequisites
 
 ### 1.1 Install the Azure Pipelines extension
 
