@@ -10,7 +10,7 @@
 
 1. You might be redirected to GitHub to install the Azure Pipelines app. If so, select **Approve & install**.
 
-1. When the **Configure** tab appears, select `.pipelines/azure-pipelines.yml`.
+1. When the **Configure** tab appears, select `.azuredevops/azure-pipelines.yml`.
 
 ## 5.1 Add pipeline variables
 
