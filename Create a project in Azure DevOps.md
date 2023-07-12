@@ -1,4 +1,3 @@
-# 3 Create a project in Azure DevOps
 
 1. In a browser, go to dev.azure.com. Sign in or create a new account.
 1. If you created a new account, follow the prompts to create an Azure DevOps organization. Azure DevOps then prompts you to create a new project. Continue to the next step to set up the project.If you signed in to an existing Azure DevOps organization, select New project to create a new project.

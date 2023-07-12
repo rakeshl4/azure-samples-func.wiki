@@ -1,4 +1,4 @@
-## 2 Create a resource group in Azure
+
 
 1. In the Visual Studio Code terminal, run the following command to sign in to Azure:
 

@@ -1,4 +1,4 @@
-## 5 Set up the pipeline in Azure Pipelines
+
 
 1. Go to **Pipelines**, and then select **New pipeline**.
 
